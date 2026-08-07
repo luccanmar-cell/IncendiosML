@@ -1,0 +1,61 @@
+{
+  "run_timestamp": "2026-07-31T07:53:49.584970-03:00",
+  "model": "Nonnegative joint neural network",
+  "model_type": "pytorch",
+  "multioutput_strategy": "joint-loss",
+  "scaler": "standard",
+  "search_trials": 30,
+  "cv_balanced_mse": 0.09810191043784057,
+  "best_params": {
+    "hidden_units": 384,
+    "hidden_layers": 2,
+    "learning_rate": 0.000914740393440245,
+    "weight_decay": 4.9207094652270734e-05,
+    "batch_size": 1024,
+    "final_weight": 0.5
+  },
+  "test_metrics": {
+    "components": {
+      "PrimaRC": {
+        "mse": 47111418.297071375,
+        "mae": 2653.1982657182325,
+        "mape_percent": 911.934898870009,
+        "mape_valid_rows": 29508,
+        "zero_target_rows": 437
+      },
+      "PrimaCasco": {
+        "mse": 137857669.59841847,
+        "mae": 1858.9022348299052,
+        "mape_percent": 41.612203090277234,
+        "mape_valid_rows": 10960,
+        "zero_target_rows": 18985
+      },
+      "PrimaClausulaAjuste": {
+        "mse": 466224.9602284421,
+        "mae": 108.0963580056951,
+        "mape_percent": 42.15485512125755,
+        "mape_valid_rows": 8279,
+        "zero_target_rows": 21666
+      },
+      "PrimaAccesorio": {
+        "mse": 13522.77194644338,
+        "mae": 3.1875216331970884,
+        "mape_percent": 22.034256479864506,
+        "mape_valid_rows": 74,
+        "zero_target_rows": 29871
+      }
+    },
+    "final_prima": {
+      "mse": 252606280.98326567,
+      "mae": 4073.323937463646,
+      "mape_percent": 70.99611103918579,
+      "mape_valid_rows": 29552,
+      "zero_target_rows": 393
+    }
+  },
+  "model_path": "artifacts\\training_runs\\20260731_075349_584970\\pytorch\\model.joblib",
+  "grouped_mape_plot_paths": {
+    "Cobertura": "artifacts\\training_runs\\20260731_075349_584970\\pytorch\\mape_by_cobertura.png",
+    "Pol6TTaCod": "artifacts\\training_runs\\20260731_075349_584970\\pytorch\\mape_by_pol6ttacod.png"
+  }
+}

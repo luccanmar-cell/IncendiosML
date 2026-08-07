@@ -1,0 +1,62 @@
+{
+  "run_timestamp": "2026-07-31T07:53:49.584970-03:00",
+  "model": "Extra trees",
+  "model_type": "extra_trees",
+  "multioutput_strategy": "native",
+  "scaler": "none",
+  "search_trials": 35,
+  "cv_balanced_mse": 0.17348708849413383,
+  "best_params": {
+    "n_estimators": 300,
+    "max_depth": 56,
+    "min_samples_split": 2,
+    "min_samples_leaf": 1,
+    "max_features": "sqrt",
+    "bootstrap": true,
+    "criterion": "squared_error"
+  },
+  "test_metrics": {
+    "components": {
+      "PrimaRC": {
+        "mse": 43598246.999303885,
+        "mae": 2212.6890074512517,
+        "mape_percent": 988.7012905697248,
+        "mape_valid_rows": 29508,
+        "zero_target_rows": 437
+      },
+      "PrimaCasco": {
+        "mse": 242078144.19469616,
+        "mae": 2140.853153578168,
+        "mape_percent": 60.357774624233095,
+        "mape_valid_rows": 10960,
+        "zero_target_rows": 18985
+      },
+      "PrimaClausulaAjuste": {
+        "mse": 1195030.9238324533,
+        "mae": 191.8039775662352,
+        "mape_percent": 51.2306174859058,
+        "mape_valid_rows": 8279,
+        "zero_target_rows": 21666
+      },
+      "PrimaAccesorio": {
+        "mse": 15649.467087173523,
+        "mae": 7.334303667835476,
+        "mape_percent": 50.460045637859174,
+        "mape_valid_rows": 74,
+        "zero_target_rows": 29871
+      }
+    },
+    "final_prima": {
+      "mse": 408636942.83237123,
+      "mae": 4114.61293008439,
+      "mape_percent": 73.64748119965239,
+      "mape_valid_rows": 29552,
+      "zero_target_rows": 393
+    }
+  },
+  "model_path": "artifacts\\training_runs\\20260731_075349_584970\\extra_trees\\model.joblib",
+  "grouped_mape_plot_paths": {
+    "Cobertura": "artifacts\\training_runs\\20260731_075349_584970\\extra_trees\\mape_by_cobertura.png",
+    "Pol6TTaCod": "artifacts\\training_runs\\20260731_075349_584970\\extra_trees\\mape_by_pol6ttacod.png"
+  }
+}
